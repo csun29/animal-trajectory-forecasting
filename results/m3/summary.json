@@ -1,0 +1,19 @@
+{
+  "seed": 123,
+  "checkpoint": "results/m0/best.pt",
+  "checkpoint_epoch": 46,
+  "n_gulls": 19,
+  "n_queries": 18728,
+  "n_support": 608,
+  "lr": 0.0001,
+  "steps": 100,
+  "batch_size": 64,
+  "loss": "charbonnier",
+  "epsilon": 0.01,
+  "m0_macro_ade_m": 1680.5499706929581,
+  "m0_macro_fde_m": 2805.3911217918594,
+  "m3_macro_ade_m": 1688.3121642070923,
+  "m3_macro_fde_m": 2811.3947608760486,
+  "ade_gain_m": -7.7621935141341964,
+  "fde_gain_m": -6.003639084189217
+}

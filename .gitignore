@@ -1,0 +1,19 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+__MACOSX/
+
+# Logs
+*.log
+
+# Large datasets
+data/raw/
+data/processed/*.parquet
+
+# Reproduction outputs
+reproduced/
+results/*_reproduced/

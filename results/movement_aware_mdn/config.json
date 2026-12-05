@@ -1,0 +1,27 @@
+{
+  "indices": "data/selected/random_500000.npy",
+  "split_file": "reference/split_support_32.npz",
+  "out_dir": "results/movement_aware_mdn",
+  "epochs": 25,
+  "batch_size": 64,
+  "eval_batch_size": 256,
+  "lr": 0.0003,
+  "weight_decay": 0.0,
+  "state_weight": 1.0,
+  "threshold_m": 100.0,
+  "seed": 123,
+  "dry_run": false,
+  "train_windows": 500000,
+  "validation_windows": 18728,
+  "spatial_scale": 14528.2958984375,
+  "temporal_scale": 6.355278015136719,
+  "geo_mean": [
+    46.907440185546875,
+    0.31324613094329834
+  ],
+  "geo_std": [
+    8.224800109863281,
+    5.429080963134766
+  ],
+  "device": "mps"
+}

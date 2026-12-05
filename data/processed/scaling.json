@@ -1,0 +1,8 @@
+{
+  "spatial_scale": 14528.2958984375,
+  "temporal_scale": 6.355278015136719,
+  "method": "95th percentile of absolute values",
+  "samples": 100000,
+  "seed": 42,
+  "sampling": "animal-balanced"
+}

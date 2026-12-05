@@ -1,0 +1,25 @@
+{
+  "indices": "data/selected/random_500000.npy",
+  "split_file": "reference/split_support_32.npz",
+  "out_dir": "results/base_mdn",
+  "epochs": 25,
+  "batch_size": 64,
+  "eval_batch_size": 256,
+  "lr": 0.001,
+  "seed": 123,
+  "components": 5,
+  "hidden_size": 128,
+  "geo_hidden": 32,
+  "resume": false,
+  "train_windows": 500000,
+  "validation_windows": 18728,
+  "geo_mean": [
+    46.907440185546875,
+    0.31324613094329834
+  ],
+  "geo_std": [
+    8.224800109863281,
+    5.429080963134766
+  ],
+  "device": "mps"
+}

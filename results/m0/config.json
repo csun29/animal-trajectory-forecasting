@@ -1,0 +1,26 @@
+{
+  "indices": "data/selected/random_500000.npy",
+  "loss": "charbonnier",
+  "delta": 0.05,
+  "epsilon": 0.01,
+  "lam": 0.25,
+  "alpha": 0.5,
+  "epochs": 50,
+  "batch_size": 64,
+  "lr": 0.001,
+  "hidden_size": 128,
+  "seed": 123,
+  "max_val_per_gull": 1000,
+  "out_dir": "results/m0",
+  "device": "mps",
+  "training_windows": 500000,
+  "validation_windows": 18728,
+  "lr_schedule": {
+    "type": "MultiStepLR",
+    "milestones": [
+      5,
+      10
+    ],
+    "gamma": 0.3
+  }
+}
